@@ -5,7 +5,7 @@ description: Keeps a log of what's been posted and picks old posts that are read
 
 # Repost Picker
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=repost-picker).
 
 Most of your followers never saw it the first time. This picks what's ready to go again and keeps track, so nothing repeats too soon.
 
